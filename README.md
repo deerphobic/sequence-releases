@@ -19,7 +19,7 @@
 
 | Platform | Supported Minecraft versions | Availability |
 | --- | --- | --- |
-| Windows | Java Edition 1.21.11, 26.2, and 26.3 | Free · Closed-source |
+| Windows | All Java Edition versions; mainly tested on 1.21.11, 26.2, and 26.3 | Free · Closed-source |
 
 ## Installation
 
