@@ -1,24 +1,33 @@
-# sequence.
+<div align="center">
 
-A free, closed-source Windows launcher and client for Minecraft: Java Edition.
+  # sequence.
 
-Sequence is preparing for its first public Beta. This repository is for its releases and updates, not its source code.
+  **A free, closed-source Windows launcher and client for Minecraft: Java Edition.**
 
-## Overview
+  [Releases](https://github.com/deerphobic/sequence-releases/releases) &nbsp; · &nbsp; [Discord](https://discord.gg/RWrUJasTza)
 
-Sequence brings a launcher and client together on Windows.
+  `WINDOWS` &nbsp; · &nbsp; `JAVA EDITION` &nbsp; · &nbsp; `BETA IN PREPARATION`
 
-## Supported Minecraft versions
+  </div>
 
-Minecraft: Java Edition 1.21.11, 26.2, and 26.3.
+  ---
+
+  > [!NOTE]
+> Sequence is preparing for its first public Beta. No public build is available yet.
+> 
+## At a glance
+
+| Platform | Supported Minecraft versions | Availability |
+| --- | --- | --- |
+| Windows | Java Edition 1.21.11, 26.2, and 26.3 | Free · Closed-source |
 
 ## Installation
 
-No public build is available yet. When the Beta is released, open [Releases](https://github.com/deerphobic/sequence-releases/releases), download the Windows installer attached to the Beta, and follow its setup prompts.
+When the Beta is released, open [Releases](https://github.com/deerphobic/sequence-releases/releases), download the Windows installer attached to the Beta, and follow the setup prompts.
 
 ## Releases and updates
 
-GitHub Releases will contain compiled builds, Windows installers, and changelogs. Updater manifests for automatic updates will be hosted in this repository when ready.
+This repository is for releases and updates, not source code. GitHub Releases will contain compiled builds, Windows installers, and changelogs. Updater manifests for automatic updates will be hosted here when ready.
 
 ## Community
 
