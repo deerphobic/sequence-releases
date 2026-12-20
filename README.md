@@ -19,3 +19,7 @@ No public build is available yet. When the Beta is released, open [Releases](htt
 ## Releases and updates
 
 GitHub Releases will contain compiled builds, Windows installers, and changelogs. Updater manifests for automatic updates will be hosted in this repository when ready.
+
+## Community
+
+Join the [official sequence. Discord](https://discord.gg/RWrUJasTza).
